@@ -8,7 +8,7 @@ Most important of all: practice **extreme communication**.
 
 4. Be proactive. Chase other developers often to make sure your work gets merged ASAP. Update Jira tickets and PRs often with the latest status to help your peers know the situation.
 
-5. Participate in as many conversations as possible in public Slack channels, Jira, Confluence, and other spaces. This helps to foster an active and rich culture, especially in a remote async company like TableCheck.
+5. Participate in as many conversations as possible in public Slack channels, Jira, Confluence, and other spaces. This helps to foster an active and rich culture, especially in a remote async company.
 
 6. Build reusable components in a way that they can be tested with StoryBook and potentially shared in other projects.
 
