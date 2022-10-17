@@ -39,3 +39,27 @@ Unhealthy competitiveness between teams (for example, this guy was promoted beca
 #### Diluted responsibility
 
 It can feel like nobody is responsible for anything. It takes balls to say: “sorry guys, I screwed up”. It is crucial to be able to take responsibility.
+
+### Problems the Good Developer Experience Solves
+
+Knowledge hoarding
+
+[Bad Product-Market Fit](https://developerexperience.io/problems/bad-product-market-fit)
+
+[Demotivated Team](https://developerexperience.io/problems/demotivated-team)
+
+["Not My Problem" Mentality](https://developerexperience.io/problems/not-my-problem-mentality)
+
+Unsuccessful Product
+
+Unhappy Clients
+
+[Disconnect Between Business and IT](https://developerexperience.io/problems/disconnect-between-business-and-it)
+
+[Toxic Team Culture](https://developerexperience.io/problems/toxic-team-culture)
+
+[Poor Code Quality](https://developerexperience.io/problems/poor-code-quality)
+
+[Increased Cost](https://developerexperience.io/problems/increased-cost)
+
+[Meaningless Work](https://developerexperience.io/problems/meaningless-work)
