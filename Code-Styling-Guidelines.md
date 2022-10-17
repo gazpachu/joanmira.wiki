@@ -28,7 +28,7 @@ How do we implement this for Front End projects?
 
 Primarily this is enforced using a combination of [eslint](https://eslint.org), [stylelint](https://stylelint.io) and [prettier](https://prettier.io). Prettier is especially useful as it is set up to forcibly change your code to fit our code style guides.
 
-Additionally, we maintain a manual list of rules that the aforementioned tools should enforce. This is available in the `@tc-react-system/eslint-config` file.
+Additionally, we maintain a manual list of rules that the aforementioned tools should enforce.
 
 #### Note on Linter Warnings vs Errors
 
