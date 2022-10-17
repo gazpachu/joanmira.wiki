@@ -1,3 +1,7 @@
+### Software Engineering
+
+[The soft parts](https://addyosmani.com/blog/software-engineering-soft-parts/)
+
 ### General Javascript/WebDev
 
 [Make your own DevTools](https://kentcdodds.com/blog/make-your-own-dev-tools) 
@@ -24,7 +28,8 @@ https://basarat.gitbook.io/typescript/
 
 [TypeScript: Union to intersection type](https://fettblog.eu/typescript-union-to-intersection/)  
 
-Git, Workflows, Release Strategies, Conventional Commit, etc.
+### Git, Workflows, Release Strategies, Conventional Commit, etc.
+
 [How does semantic-release integrate with Trunk-based development? · Issue #1529 · semantic-release/semantic-release](https://github.com/semantic-release/semantic-release/issues/1529#issuecomment-882774861) 
 
 [Trunk Based Development](https://trunkbaseddevelopment.com/release-from-trunk/) 
