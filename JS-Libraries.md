@@ -20,8 +20,6 @@ There is a “React” wrapper, but it seems like it’s a bit finnicky to use a
 
 [dndkit](https://dndkit.com/) - a generic drag and drop implementation with hooks usage (under review in Settings App, replaces [react-beautiful-dnd](https://github.com/atlassian/react-beautiful-dnd#readme))
 
-implementation MR https://gitlab.com/tablecheck/frontend/portal-apps/settings-frontend/-/merge_requests/119 
-
 External Packages
 
 [@apollo/client](https://www.npmjs.com/package/@apollo/client) - GraphQL connection library for react ([docs](https://www.apollographql.com/docs/react/))
@@ -44,11 +42,11 @@ External Packages
 
 [copy-to-clipboard](https://www.npmjs.com/package/copy-to-clipboard) - yes
 
-[currency.js](https://currency.js.org/) - Currency formatter library, please use the definitions from Pokedex (In progress) or from [Monolith](https://gitlab.com/tablecheck/monolith/tablesolution/-/blob/develop/engines/vesper_core/config/data/currencies.yml) converted to JSON.
+[currency.js](https://currency.js.org/) - Currency formatter library.
 
 [dayzed](https://github.com/deseretdigital/dayzed) - calendar/datepicker library used in @tablekit/calendar component
 
-[date-fns](http://date-fns.org/) - it’s recommended to use moment when possible due to timezone and localisation requirements in our applications. In cases where you are dealing with pure unlocalised dates then date-fns can be used with moderation when native date functions are insufficient.
+[date-fns](http://date-fns.org/) - it’s recommended to use moment when possible due to timezone and localization requirements in our applications. In cases where you are dealing with pure unlocalised dates then date-fns can be used with moderation when native date functions are insufficient.
 
 [dom-to-image](https://www.npmjs.com/package/dom-to-image) - a library which can turn arbitrary DOM node into a vector (SVG) or raster (PNG or JPEG) image, written in JavaScript
 
